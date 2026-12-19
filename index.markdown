@@ -12,7 +12,7 @@ I am fascinated by the study of intelligence, both biological and artificial. My
 Outside of research I love music, which is doubtlessly thanks to many years of training in piano performance and composition at the [Suzuki Music Institute of Dallas](https://www.suzukimusicdallas.org/) where I studied with Dr. Bret Serrin. I also enjoy cooking, reading (fiction mostly), and the great outdoors.
 
 ## Teaching
-COMSE 6998: Computation & The Brain (Fall 2025, Co-Instructor)
+COMSE 6998: Computation & The Brain (Fall 2025, Fall 2026, Co-Instructor)
 
 [CS 6550/8803: Continuous Algorithms - Optimization and Sampling](https://santoshv.github.io/2023CS6550/contalgos.html) (Spring 2023, Teaching Assistant)
 
@@ -21,10 +21,13 @@ CS 4540: Advanced Algorithms (Fall 2022, Teaching Assistant)
 ## Papers
 
 * * *
-[Coin-Flipping In The Brain: Statistical Learning with Neuronal Assemblies](https://arxiv.org/abs/2406.07715)
+[Coin-Flipping In The Brain: Statistical Learning with Neuronal Assemblies](https://arxiv.org/abs/2406.07715) (PNAS, in press)
 _with Dan Mitroposky, Christos Papadimitriou, & Santosh Vempala_
 
-[Computation with sequences of assemblies in a model of the brain](https://arxiv.org/abs/2306.03812) (ALT 2024, Neural Computation [in press])
+[Continuous Laten Contexts Enable Efficient Online Learning in Transformers](https://arxiv.org/pdf/2605.09867) (ICLR 2027, in press)
+_with Emile Anand, Abdullah Ateyeh, & Xinyuan Cao_
+
+[Computation with sequences of assemblies in a model of the brain](https://arxiv.org/abs/2306.03812) (ALT 2024, Neural Computation)
 
 _with Christos Papadimitriou & Santosh Vempala_
 
