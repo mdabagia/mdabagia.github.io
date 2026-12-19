@@ -22,9 +22,11 @@ CS 4540: Advanced Algorithms (Fall 2022, Teaching Assistant)
 
 * * *
 [Coin-Flipping In The Brain: Statistical Learning with Neuronal Assemblies](https://arxiv.org/abs/2406.07715) (PNAS, in press)
+
 _with Dan Mitroposky, Christos Papadimitriou, & Santosh Vempala_
 
 [Continuous Laten Contexts Enable Efficient Online Learning in Transformers](https://arxiv.org/pdf/2605.09867) (ICLR 2027, in press)
+
 _with Emile Anand, Abdullah Ateyeh, & Xinyuan Cao_
 
 [Computation with sequences of assemblies in a model of the brain](https://arxiv.org/abs/2306.03812) (ALT 2024, Neural Computation)
